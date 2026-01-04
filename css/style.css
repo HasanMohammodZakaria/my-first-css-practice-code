@@ -1,0 +1,26 @@
+.blog {
+    background-color: cornsilk;
+}
+
+h2 {
+    text-decoration: underline;
+}
+
+#second-blog {
+    background-color: lightcyan;
+    /* display: none; */
+    /* visibility: hidden; */
+
+}
+#unde {
+    color: blue;
+    background-color: white;
+    padding: 5px;
+    margin: 10px;
+    height: 200px;
+    width: 200px;
+    display: block;
+}
+/* li {
+    display: inline;
+} */

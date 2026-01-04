@@ -1,0 +1,68 @@
+#third-para {
+    color: red;
+}
+
+h2 {
+    color: greenyellow;
+    text-align: justify;
+    font-size: 48px;
+    font-family:'Courier New', Courier, monospace;
+    font-style: italic;
+
+}
+.para {
+    background-color: darkolivegreen;
+    color: white;
+    text-align: justify;
+    font-size: 16px;
+    font-family:'Courier New', Courier, monospace;
+    font-style: italic; 
+}
+.rerum {
+    background-color: aliceblue;
+    color: black;
+    padding: 10px;
+    border-radius: 20px;
+    display: block;
+    width: 200px;
+}
+
+ul {
+    color: blue;
+    list-style: none;
+}
+
+.divone {
+    height: 60vh;
+    background-color: aqua;
+    background-image: url('../images/pedro-kummel.jpg');
+    background-repeat: no-repeat;
+    background-position: bottom center;
+    background-size: 500px;
+    border-radius: 20px;
+    margin-bottom: 50px;
+}
+.divtwo {
+    height: 60vh;
+    background-color:bisque;
+    background-image: url('../images/andreas-slotosch.jpg');
+    background-repeat: no-repeat;
+    /* background-position: right center; */
+    background-size: cover;
+    box-shadow: 10px 10px 5px 8px black;
+    margin-bottom: 50px;
+    border: 3px dashed rgb(109, 4, 4);
+}
+
+.sit {
+    /* display: none; */
+    /* visibility: hidden; */
+}
+
+.quia {
+    color: blue;
+    height: 100px;
+    width: 100px;
+    display: inline-block;
+    padding: 5px;
+}
